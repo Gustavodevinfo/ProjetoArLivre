@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar notícia</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-page">
+
+<header class="topbar">
+    <a href="/menu/index.html">←</a>
+    <h1>Solicite uma notícia</h1>
+</header>
+
+<main class="panel small">
+    <form id="sugestaoForm" class="form-column">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="text" id="fonte" placeholder="Fonte" required>
+        <textarea id="descricao" placeholder="Descrição" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p class="obs">As notícias passarão por uma revisão antes de serem postadas.</p>
+    <p id="mensagem"></p>
+
+    <div style="margin-top: 20px;">
+        <a href="/noticias/">Ver notícias cadastradas</a>
+    </div>
+</main>
+
+<script src="/js/api.js"></script>
+<script src="/js/noticia-form.js"></script>
+</body>
+</html>
